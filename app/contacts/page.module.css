@@ -1,0 +1,330 @@
+.page {
+  padding-top: 64px;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.header {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  padding: 60px 0;
+  margin-bottom: 60px;
+}
+
+.headerText {
+  margin-top: 16px;
+  color: var(--text2);
+  font-size: 16px;
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+/* Contact cards */
+.contactsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-content: start;
+}
+
+.contactCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  padding: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: all 0.2s;
+}
+
+.contactCard:hover {
+  border-color: var(--border2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.cardIcon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.cardLine {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.cardHint {
+  font-size: 12px;
+  color: var(--text3);
+  margin-top: 6px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.cardLink {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  transition: opacity 0.2s;
+}
+
+.cardLink:hover { opacity: 0.75; }
+
+/* Right side */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Messengers */
+.messengersCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  padding: 28px;
+}
+
+.messengersTitle {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.messengersText {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.messengers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.messengerBtn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  border-radius: var(--radius2);
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.messengerIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.messengerName {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.messengerSub {
+  display: block;
+  font-size: 12px;
+  color: var(--text3);
+  font-family: 'JetBrains Mono', monospace;
+  margin-top: 2px;
+}
+
+.whatsapp {
+  background: rgba(37,211,102,0.08);
+  border-color: rgba(37,211,102,0.2);
+}
+.whatsapp:hover {
+  background: rgba(37,211,102,0.15);
+  transform: translateX(4px);
+}
+.whatsapp .messengerIcon {
+  background: rgba(37,211,102,0.15);
+  color: #25D366;
+}
+
+.telegram {
+  background: rgba(0,136,204,0.08);
+  border-color: rgba(0,136,204,0.2);
+}
+.telegram:hover {
+  background: rgba(0,136,204,0.15);
+  transform: translateX(4px);
+}
+.telegram .messengerIcon {
+  background: rgba(0,136,204,0.15);
+  color: #0088cc;
+}
+
+.instagram {
+  background: rgba(225,48,108,0.08);
+  border-color: rgba(225,48,108,0.2);
+}
+.instagram:hover {
+  background: rgba(225,48,108,0.15);
+  transform: translateX(4px);
+}
+.instagram .messengerIcon {
+  background: rgba(225,48,108,0.1);
+}
+
+/* Map */
+.mapCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  overflow: hidden;
+}
+
+.mapPlaceholder {
+  height: 180px;
+  background:
+    linear-gradient(135deg, var(--bg3) 0%, var(--surface2) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.mapPlaceholder::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+}
+
+.mapPin {
+  font-size: 40px;
+  position: relative;
+  animation: float1 3s ease-in-out infinite;
+}
+
+.mapText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  color: var(--text);
+}
+
+.mapText strong {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+}
+
+.mapText span {
+  font-size: 13px;
+  color: var(--text2);
+}
+
+.mapLink {
+  display: block;
+  padding: 14px 20px;
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  border-top: 1px solid var(--border);
+  transition: background 0.2s;
+}
+
+.mapLink:hover {
+  background: var(--accent-dim);
+}
+
+/* FAQ */
+.faq {
+  border-top: 1px solid var(--border);
+  padding-top: 60px;
+}
+
+.faqTitle {
+  margin-bottom: 40px;
+}
+
+.faqGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.faqItem {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  padding: 24px;
+  transition: border-color 0.2s;
+}
+
+.faqItem:hover {
+  border-color: var(--border2);
+}
+
+.faqQ {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.faqA {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+
+@keyframes float1 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+  .contactsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .contactsGrid { grid-template-columns: 1fr; }
+  .faqGrid { grid-template-columns: 1fr; }
+}
